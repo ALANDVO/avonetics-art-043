@@ -1,0 +1,447 @@
+{
+  "schema": 1,
+  "repository": "alandvo/avonetics-art-043",
+  "images": [
+    {
+      "source": "covers/ep/a_20261201_091212_c7f89f.jpg",
+      "bytes": 91605,
+      "localMtime": 1796116343.7365565,
+      "file": "images/099a56e6c9987f1c33c395d652400a1cf9f3d63abde2e2f6336b10b7b5c063b7.jpg",
+      "sha256": "099a56e6c9987f1c33c395d652400a1cf9f3d63abde2e2f6336b10b7b5c063b7"
+    },
+    {
+      "source": "covers/song/song_20261130_231016_4c07.jpg",
+      "bytes": 1219562,
+      "localMtime": 1796080217.693653,
+      "file": "images/ac04e740f049d0007515d0d7247f708e893fbae01e128431dfc735a4f5b1a5cc.jpg",
+      "sha256": "ac04e740f049d0007515d0d7247f708e893fbae01e128431dfc735a4f5b1a5cc"
+    },
+    {
+      "source": "covers/song/song_20261130_233036_dbdf.jpg",
+      "bytes": 696830,
+      "localMtime": 1796081438.1701517,
+      "file": "images/dc1105cfb14e2a9950f35f8cb50e90c3be1a958aa3d3956ff9ef550da204cab2.jpg",
+      "sha256": "dc1105cfb14e2a9950f35f8cb50e90c3be1a958aa3d3956ff9ef550da204cab2"
+    },
+    {
+      "source": "covers/song/song_20261201_001027_c0c8.jpg",
+      "bytes": 924020,
+      "localMtime": 1796083828.9585724,
+      "file": "images/43d3cdb79e3c76dc51fe5790c7ede305e55c501e3137906159fd5a86666dddc9.jpg",
+      "sha256": "43d3cdb79e3c76dc51fe5790c7ede305e55c501e3137906159fd5a86666dddc9"
+    },
+    {
+      "source": "covers/song/song_20261201_002013_d0af.jpg",
+      "bytes": 1168293,
+      "localMtime": 1796084415.4955864,
+      "file": "images/aaa62d8f4a63cb7fb67b6c9f0a777f1538025fea052f190a233b27527e94c30a.jpg",
+      "sha256": "aaa62d8f4a63cb7fb67b6c9f0a777f1538025fea052f190a233b27527e94c30a"
+    },
+    {
+      "source": "covers/song/song_20261201_003019_4c04.jpg",
+      "bytes": 624227,
+      "localMtime": 1796085021.2233129,
+      "file": "images/087ca7320e64a73ac0a9443e6c03f45177e0a3f41097440995b3dcce2bc2f874.jpg",
+      "sha256": "087ca7320e64a73ac0a9443e6c03f45177e0a3f41097440995b3dcce2bc2f874"
+    },
+    {
+      "source": "covers/song/song_20261201_005028_e863.jpg",
+      "bytes": 781796,
+      "localMtime": 1796086230.9162023,
+      "file": "images/afc76a4d45ee313c30aadefdd30c2d99bd96c65f8a8edf1c4176750818a6d01f.jpg",
+      "sha256": "afc76a4d45ee313c30aadefdd30c2d99bd96c65f8a8edf1c4176750818a6d01f"
+    },
+    {
+      "source": "covers/song/song_20261201_010054_b10b.jpg",
+      "bytes": 927386,
+      "localMtime": 1796086856.0685422,
+      "file": "images/e98cfc8d41faf9fffa225a5b85c4cf73b8ac2c2a00fe0f482db646ee6ff65074.jpg",
+      "sha256": "e98cfc8d41faf9fffa225a5b85c4cf73b8ac2c2a00fe0f482db646ee6ff65074"
+    },
+    {
+      "source": "covers/song/song_20261201_012013_c5d7.jpg",
+      "bytes": 963550,
+      "localMtime": 1796088014.4871392,
+      "file": "images/fe594ca134a21fc266a96d62436e71863ba0d50f20d1cc9cb48135ff4abded2d.jpg",
+      "sha256": "fe594ca134a21fc266a96d62436e71863ba0d50f20d1cc9cb48135ff4abded2d"
+    },
+    {
+      "source": "covers/song/song_20261201_020122_ed11.jpg",
+      "bytes": 1299188,
+      "localMtime": 1796090484.4791536,
+      "file": "images/43c3ec5613f9d1047fc970a285edb390bb865f843c4301d728d45dc20d8cbe4b.jpg",
+      "sha256": "43c3ec5613f9d1047fc970a285edb390bb865f843c4301d728d45dc20d8cbe4b"
+    },
+    {
+      "source": "covers/song/song_20261201_031018_fbee.jpg",
+      "bytes": 866154,
+      "localMtime": 1796094619.6223936,
+      "file": "images/903f87495e07f37a6debb5bc2acffa87b90b0fa84da6338adf59705f525496d1.jpg",
+      "sha256": "903f87495e07f37a6debb5bc2acffa87b90b0fa84da6338adf59705f525496d1"
+    },
+    {
+      "source": "covers/song/song_20261201_034410_4ba1.jpg",
+      "bytes": 766246,
+      "localMtime": 1796096653.893287,
+      "file": "images/e2285df40dd5d86880ab7b21db340de32f38e2efa9ee8067568741c55c14951b.jpg",
+      "sha256": "e2285df40dd5d86880ab7b21db340de32f38e2efa9ee8067568741c55c14951b"
+    },
+    {
+      "source": "covers/song/song_20261201_040052_47e8.jpg",
+      "bytes": 801745,
+      "localMtime": 1796097654.6638076,
+      "file": "images/099a4fae6a2a6672030f8365aa00b48be51610edbb7e32c72dcacb1ce12917c2.jpg",
+      "sha256": "099a4fae6a2a6672030f8365aa00b48be51610edbb7e32c72dcacb1ce12917c2"
+    },
+    {
+      "source": "covers/song/song_20261201_042017_7d6d.jpg",
+      "bytes": 949372,
+      "localMtime": 1796098819.4558315,
+      "file": "images/58264ea326281ffacbad3f0985d1c4c1c28d60a6b6c313e812e8674d9cb498c9.jpg",
+      "sha256": "58264ea326281ffacbad3f0985d1c4c1c28d60a6b6c313e812e8674d9cb498c9"
+    },
+    {
+      "source": "covers/song/song_20261201_050309_237c.jpg",
+      "bytes": 938316,
+      "localMtime": 1796101390.4147532,
+      "file": "images/068ce77f57512714b63152f78fa967d089cf84873edafd6d43dafefcc9e5d840.jpg",
+      "sha256": "068ce77f57512714b63152f78fa967d089cf84873edafd6d43dafefcc9e5d840"
+    },
+    {
+      "source": "covers/song/song_20261201_051012_3ab6.jpg",
+      "bytes": 894961,
+      "localMtime": 1796101813.732162,
+      "file": "images/6e7afa9e0785c42b3ef6c550a101c6dd779eaa5b234a1d500269c6f5d766b4a5.jpg",
+      "sha256": "6e7afa9e0785c42b3ef6c550a101c6dd779eaa5b234a1d500269c6f5d766b4a5"
+    },
+    {
+      "source": "covers/song/song_20261201_054516_38cd.jpg",
+      "bytes": 916196,
+      "localMtime": 1796103917.60274,
+      "file": "images/43795cc21f989b29d2b278a100be62d445a5e923988253a2bee6e4519e4cecbc.jpg",
+      "sha256": "43795cc21f989b29d2b278a100be62d445a5e923988253a2bee6e4519e4cecbc"
+    },
+    {
+      "source": "covers/song/song_20261201_060100_ab36.jpg",
+      "bytes": 821579,
+      "localMtime": 1796104863.46879,
+      "file": "images/0dc73e8be6b15d1fe010cc71dd5d17bf7fbacd00e00449fca4149d669fcb7b7d.jpg",
+      "sha256": "0dc73e8be6b15d1fe010cc71dd5d17bf7fbacd00e00449fca4149d669fcb7b7d"
+    },
+    {
+      "source": "covers/song/song_20261201_063018_b5cc.jpg",
+      "bytes": 922860,
+      "localMtime": 1796106619.722906,
+      "file": "images/940e7b33f889a8947ac9f32ffdce3b222cc56f8903166a31eaa1c778c71c8370.jpg",
+      "sha256": "940e7b33f889a8947ac9f32ffdce3b222cc56f8903166a31eaa1c778c71c8370"
+    },
+    {
+      "source": "covers/song/song_20261201_064013_c75f.jpg",
+      "bytes": 1141482,
+      "localMtime": 1796107214.8144784,
+      "file": "images/12918bec77aa28a477e5d26137ff7174c345bc2ce929e01fd125ed11b651030f.jpg",
+      "sha256": "12918bec77aa28a477e5d26137ff7174c345bc2ce929e01fd125ed11b651030f"
+    },
+    {
+      "source": "covers/song/song_20261201_074011_a5d0.jpg",
+      "bytes": 922622,
+      "localMtime": 1796110813.167761,
+      "file": "images/dced4027733c1257bbfbbe4f90d5ea3e994e383b416078d78845763409343ef9.jpg",
+      "sha256": "dced4027733c1257bbfbbe4f90d5ea3e994e383b416078d78845763409343ef9"
+    },
+    {
+      "source": "covers/song/song_20261201_083032_3043.jpg",
+      "bytes": 992923,
+      "localMtime": 1796113834.1530414,
+      "file": "images/9b05af711b4e3351ab293039dcc67f13c8b0a5bbee25b2eeb56b1a8bc3f8be9a.jpg",
+      "sha256": "9b05af711b4e3351ab293039dcc67f13c8b0a5bbee25b2eeb56b1a8bc3f8be9a"
+    },
+    {
+      "source": "covers/song/song_20261201_083712_0821.jpg",
+      "bytes": 775914,
+      "localMtime": 1796114234.1219723,
+      "file": "images/1074db324d6c9836513de22308a03f02c1c82b35a6c34a2c2c95690b86fd4281.jpg",
+      "sha256": "1074db324d6c9836513de22308a03f02c1c82b35a6c34a2c2c95690b86fd4281"
+    },
+    {
+      "source": "covers/song/song_20261201_084017_1d8f.jpg",
+      "bytes": 920604,
+      "localMtime": 1796114418.6682756,
+      "file": "images/2ad8d430c1f404e9157d6bddf2da6a677aaaf13620a5cde7c02e71d66fb242ca.jpg",
+      "sha256": "2ad8d430c1f404e9157d6bddf2da6a677aaaf13620a5cde7c02e71d66fb242ca"
+    },
+    {
+      "source": "covers/song/song_20261201_085011_dbfa.jpg",
+      "bytes": 758815,
+      "localMtime": 1796115013.3581958,
+      "file": "images/666122ad9e38d7760e658ad7a673d696b87efb84218b6d73f3c7c1c91c6c8db6.jpg",
+      "sha256": "666122ad9e38d7760e658ad7a673d696b87efb84218b6d73f3c7c1c91c6c8db6"
+    },
+    {
+      "source": "covers/song/song_20261201_090103_8265.jpg",
+      "bytes": 905270,
+      "localMtime": 1796115668.505584,
+      "file": "images/6abc58ba85f3b3b40b040d17800506644f8950f3f671ddc252bf1ea177a67d23.jpg",
+      "sha256": "6abc58ba85f3b3b40b040d17800506644f8950f3f671ddc252bf1ea177a67d23"
+    },
+    {
+      "source": "covers/song/song_20261201_091011_17e7.jpg",
+      "bytes": 479433,
+      "localMtime": 1796116212.9683025,
+      "file": "images/89d0638d8b03cea578ff40e5f9d8241118b66f6107e540548534d176b40e55df.jpg",
+      "sha256": "89d0638d8b03cea578ff40e5f9d8241118b66f6107e540548534d176b40e55df"
+    },
+    {
+      "source": "covers/song/song_20261201_094017_b0c0.jpg",
+      "bytes": 933636,
+      "localMtime": 1796118018.2810524,
+      "file": "images/e8e168b811693daffd1db090634e3f1e14e5a5d8b9cd7491610f0d9f652b0511.jpg",
+      "sha256": "e8e168b811693daffd1db090634e3f1e14e5a5d8b9cd7491610f0d9f652b0511"
+    },
+    {
+      "source": "covers/song/song_20261201_100041_de25.jpg",
+      "bytes": 617076,
+      "localMtime": 1796119243.056648,
+      "file": "images/0f7f46b6be0b5d2e838dba35adcad3317efcfbc2c7aa11ab39016274f673e0c5.jpg",
+      "sha256": "0f7f46b6be0b5d2e838dba35adcad3317efcfbc2c7aa11ab39016274f673e0c5"
+    },
+    {
+      "source": "covers/song/song_20261201_103034_ebd5.jpg",
+      "bytes": 985873,
+      "localMtime": 1796121036.362676,
+      "file": "images/846a4d46db63fb7f5c7b2feb9d95432824576b77c4fbe613cd3a03a9830fb825.jpg",
+      "sha256": "846a4d46db63fb7f5c7b2feb9d95432824576b77c4fbe613cd3a03a9830fb825"
+    },
+    {
+      "source": "covers/song/song_20261201_120219_0fdf.jpg",
+      "bytes": 770906,
+      "localMtime": 1796126540.36081,
+      "file": "images/806e5a37490ece51dcd98a8b31bc2dcba48345625e94cf41a46142c7f3c7346a.jpg",
+      "sha256": "806e5a37490ece51dcd98a8b31bc2dcba48345625e94cf41a46142c7f3c7346a"
+    },
+    {
+      "source": "covers/song/song_20261201_122011_9f4d.jpg",
+      "bytes": 922243,
+      "localMtime": 1796127612.7918758,
+      "file": "images/40e036c427c34afd71fc8f07220c17439a60487139372cf4a0d1ca4700f555f5.jpg",
+      "sha256": "40e036c427c34afd71fc8f07220c17439a60487139372cf4a0d1ca4700f555f5"
+    },
+    {
+      "source": "covers/song/song_20261201_124017_3c06.jpg",
+      "bytes": 910400,
+      "localMtime": 1796128819.0372255,
+      "file": "images/be857600c3b5d0a2c169c5650192ca2e986c5a08c71e0e07f4ecbaf825868ae2.jpg",
+      "sha256": "be857600c3b5d0a2c169c5650192ca2e986c5a08c71e0e07f4ecbaf825868ae2"
+    },
+    {
+      "source": "covers/song/song_20261201_131120_7254.jpg",
+      "bytes": 89849,
+      "localMtime": 1796130693.5787294,
+      "file": "images/8a65c62d7817162e78f05f23d3180e5ee506c725396de2f0cdb21dcbfb8a3a81.jpg",
+      "sha256": "8a65c62d7817162e78f05f23d3180e5ee506c725396de2f0cdb21dcbfb8a3a81"
+    },
+    {
+      "source": "covers/song/song_20261201_132117_17e6.jpg",
+      "bytes": 819479,
+      "localMtime": 1796131285.6837204,
+      "file": "images/54bb024900ef138797664cd92762083f9c823c8eea82b55d65f700ca002a76bf.jpg",
+      "sha256": "54bb024900ef138797664cd92762083f9c823c8eea82b55d65f700ca002a76bf"
+    },
+    {
+      "source": "covers/song/song_20261201_142112_87de.jpg",
+      "bytes": 863523,
+      "localMtime": 1796134878.0879,
+      "file": "images/7a57adcc3877e2565c10d9a1cab7ac8b332667c5a20b05c38f3b840e05d6cc2d.jpg",
+      "sha256": "7a57adcc3877e2565c10d9a1cab7ac8b332667c5a20b05c38f3b840e05d6cc2d"
+    },
+    {
+      "source": "covers/song/song_20261201_152117_3974.jpg",
+      "bytes": 75959,
+      "localMtime": 1796138494.4747193,
+      "file": "images/e1a5b997c425164121c6a2375125a870af2093fccc6e329d2721a6087b39651e.jpg",
+      "sha256": "e1a5b997c425164121c6a2375125a870af2093fccc6e329d2721a6087b39651e"
+    },
+    {
+      "source": "covers/song/song_20261201_154116_c432.jpg",
+      "bytes": 745569,
+      "localMtime": 1796139685.461034,
+      "file": "images/ebd815bdd53e7a09dcf1fd4de02f16b64e9cbee8a08bc9c48359f4c13b8a9a86.jpg",
+      "sha256": "ebd815bdd53e7a09dcf1fd4de02f16b64e9cbee8a08bc9c48359f4c13b8a9a86"
+    },
+    {
+      "source": "covers/song/song_20261201_160419_505d.jpg",
+      "bytes": 866993,
+      "localMtime": 1796141067.6503117,
+      "file": "images/571160b7cd137e8de31c1d02e6c792e67767cff2d379399168e08d0e69aae2f4.jpg",
+      "sha256": "571160b7cd137e8de31c1d02e6c792e67767cff2d379399168e08d0e69aae2f4"
+    },
+    {
+      "source": "covers/song/song_20261201_163417_dda4.jpg",
+      "bytes": 607060,
+      "localMtime": 1796142870.4470122,
+      "file": "images/bc0ab2cb41ccc7c16fe665433f2b6e3b0e4089eab78ac1edbba9dc7dc3108945.jpg",
+      "sha256": "bc0ab2cb41ccc7c16fe665433f2b6e3b0e4089eab78ac1edbba9dc7dc3108945"
+    },
+    {
+      "source": "covers/song/song_20261201_173217_213d.jpg",
+      "bytes": 1012164,
+      "localMtime": 1796146344.4896023,
+      "file": "images/0b7468d01367c7321a63d61630a11bf7287da55f2b05e964822c990b7b03d130.jpg",
+      "sha256": "0b7468d01367c7321a63d61630a11bf7287da55f2b05e964822c990b7b03d130"
+    },
+    {
+      "source": "covers/song/song_20261201_174015_0b71.jpg",
+      "bytes": 1067023,
+      "localMtime": 1796146816.477872,
+      "file": "images/4f6e440c3ccc1b9bafd0812454bc45cbf92fb77163e08ab9b9156bbeda4ce01f.jpg",
+      "sha256": "4f6e440c3ccc1b9bafd0812454bc45cbf92fb77163e08ab9b9156bbeda4ce01f"
+    },
+    {
+      "source": "covers/song/song_20261201_181013_fe32.jpg",
+      "bytes": 912875,
+      "localMtime": 1796148615.166007,
+      "file": "images/231a6882f269d7ac605f50f171b2abd67a2fa02ac5557a7e3b4462a5673422fb.jpg",
+      "sha256": "231a6882f269d7ac605f50f171b2abd67a2fa02ac5557a7e3b4462a5673422fb"
+    },
+    {
+      "source": "covers/song/song_20261201_182016_ab2f.jpg",
+      "bytes": 1150299,
+      "localMtime": 1796149218.202539,
+      "file": "images/def6730a7d6d88b418c609499a071fb31c2c7a631f08c479c3afdfb519c3cb7a.jpg",
+      "sha256": "def6730a7d6d88b418c609499a071fb31c2c7a631f08c479c3afdfb519c3cb7a"
+    },
+    {
+      "source": "covers/song/song_20261201_183028_c8e1.jpg",
+      "bytes": 1049039,
+      "localMtime": 1796149829.7047424,
+      "file": "images/eb9a8f55c4d981c96da956b9e77bf21d2ce093b60d1c86ca14d2415fcc0212a7.jpg",
+      "sha256": "eb9a8f55c4d981c96da956b9e77bf21d2ce093b60d1c86ca14d2415fcc0212a7"
+    },
+    {
+      "source": "covers/song/song_20261201_185015_a19f.jpg",
+      "bytes": 876033,
+      "localMtime": 1796151016.2736557,
+      "file": "images/37bf2dc2869bb780d786f1a73206e6a1a49ff7f4d5dbbcccf5dcc8102778a97e.jpg",
+      "sha256": "37bf2dc2869bb780d786f1a73206e6a1a49ff7f4d5dbbcccf5dcc8102778a97e"
+    },
+    {
+      "source": "covers/song/song_20261201_190218_b9ce.jpg",
+      "bytes": 1048442,
+      "localMtime": 1796151741.1725833,
+      "file": "images/d453c61ba40f3c344c9bd91472ce653f4967a0530e2ac143b952ae9b6ed6ac00.jpg",
+      "sha256": "d453c61ba40f3c344c9bd91472ce653f4967a0530e2ac143b952ae9b6ed6ac00"
+    },
+    {
+      "source": "covers/song/song_20261201_191011_3d2a.jpg",
+      "bytes": 653672,
+      "localMtime": 1796152212.2897534,
+      "file": "images/2a6f69aa0aeed61a51c20954839008e51be2e5fa141586525770ee4b0fe4e2ac.jpg",
+      "sha256": "2a6f69aa0aeed61a51c20954839008e51be2e5fa141586525770ee4b0fe4e2ac"
+    },
+    {
+      "source": "covers/song/song_20261201_192210_e8e0.jpg",
+      "bytes": 993143,
+      "localMtime": 1796152931.0227187,
+      "file": "images/160555a865f7d35b41c8bdbac7016bbde7d94a4d1455eefd242f3c995d6d5e78.jpg",
+      "sha256": "160555a865f7d35b41c8bdbac7016bbde7d94a4d1455eefd242f3c995d6d5e78"
+    },
+    {
+      "source": "covers/song/song_20261201_193038_14e0.jpg",
+      "bytes": 721029,
+      "localMtime": 1796153439.5765698,
+      "file": "images/d0f67a40e214ef02df5d3bc3d3cc68bd9d306dd773a3b7800752d947fc3c1c3d.jpg",
+      "sha256": "d0f67a40e214ef02df5d3bc3d3cc68bd9d306dd773a3b7800752d947fc3c1c3d"
+    },
+    {
+      "source": "covers/song/song_20261201_194019_3596.jpg",
+      "bytes": 916832,
+      "localMtime": 1796154020.3578982,
+      "file": "images/62298e62deb65be0dcede0d5469d0db99927e91a45cfc6755053f95845f61a66.jpg",
+      "sha256": "62298e62deb65be0dcede0d5469d0db99927e91a45cfc6755053f95845f61a66"
+    },
+    {
+      "source": "covers/song/song_20261201_195020_afc0.jpg",
+      "bytes": 973694,
+      "localMtime": 1796154621.282707,
+      "file": "images/c4973acb7ea575376d38a547117b4c27a4d3fcc3b83460970f66f009ccf01908.jpg",
+      "sha256": "c4973acb7ea575376d38a547117b4c27a4d3fcc3b83460970f66f009ccf01908"
+    },
+    {
+      "source": "covers/song/song_20261201_200040_1444.jpg",
+      "bytes": 906023,
+      "localMtime": 1796155242.1902993,
+      "file": "images/dac7b7602d43d65b6e3c4239de65e958a1a97cd0b12348f05028889d7fba4a52.jpg",
+      "sha256": "dac7b7602d43d65b6e3c4239de65e958a1a97cd0b12348f05028889d7fba4a52"
+    },
+    {
+      "source": "covers/song/song_20261201_201018_8dea.jpg",
+      "bytes": 812201,
+      "localMtime": 1796155820.3920434,
+      "file": "images/41a7aea973af4a6934f541dc42a14ada384952e236df26386126767f49be46ad.jpg",
+      "sha256": "41a7aea973af4a6934f541dc42a14ada384952e236df26386126767f49be46ad"
+    },
+    {
+      "source": "covers/song/song_20261201_203026_8807.jpg",
+      "bytes": 654658,
+      "localMtime": 1796157028.5410883,
+      "file": "images/2704e407e3fecbe86f218300b1268976508ada146da2c2c12299b4276070faf2.jpg",
+      "sha256": "2704e407e3fecbe86f218300b1268976508ada146da2c2c12299b4276070faf2"
+    },
+    {
+      "source": "covers/song/song_20261201_204710_c782.jpg",
+      "bytes": 634535,
+      "localMtime": 1796158031.4280114,
+      "file": "images/b91b2c3106ff803c923e1fd788a7030a0ffd2cea0a01a15bcb86964dcbd43a3e.jpg",
+      "sha256": "b91b2c3106ff803c923e1fd788a7030a0ffd2cea0a01a15bcb86964dcbd43a3e"
+    },
+    {
+      "source": "covers/song/song_20261201_205020_ee8f.jpg",
+      "bytes": 869347,
+      "localMtime": 1796158222.1428537,
+      "file": "images/b558a21f01e4b87cd913a71148a44c6c0be1b4a31389ee31c2408a92efd6c1e9.jpg",
+      "sha256": "b558a21f01e4b87cd913a71148a44c6c0be1b4a31389ee31c2408a92efd6c1e9"
+    },
+    {
+      "source": "covers/song/song_20261201_210143_c7df.jpg",
+      "bytes": 872089,
+      "localMtime": 1796158907.9681494,
+      "file": "images/f4186af0b4c8ac7f2378e9a1811e6d5f3b5367914e9b27ad7d8cddc094b03a37.jpg",
+      "sha256": "f4186af0b4c8ac7f2378e9a1811e6d5f3b5367914e9b27ad7d8cddc094b03a37"
+    },
+    {
+      "source": "covers/song/song_20261201_215023_f0b0.jpg",
+      "bytes": 1145197,
+      "localMtime": 1796161824.4845293,
+      "file": "images/c00533c4514182c40fcdef55841533e11f8d4667bee6f9c276dc85916fd82e4c.jpg",
+      "sha256": "c00533c4514182c40fcdef55841533e11f8d4667bee6f9c276dc85916fd82e4c"
+    },
+    {
+      "source": "covers/song/song_20261201_220048_0ee7.jpg",
+      "bytes": 629413,
+      "localMtime": 1796162450.4411037,
+      "file": "images/54787908c59c5852d087a15e5ae7e03d4f3dc37ded5f0ff4a19c3147bea97e9a.jpg",
+      "sha256": "54787908c59c5852d087a15e5ae7e03d4f3dc37ded5f0ff4a19c3147bea97e9a"
+    },
+    {
+      "source": "covers/song/song_20261201_222018_8588.jpg",
+      "bytes": 742006,
+      "localMtime": 1796163618.9655924,
+      "file": "images/c5ef77ce7d8a7e3c5130aa8e74fa6d34e01555a9ea811d3d091e43d3c6ac3cc9.jpg",
+      "sha256": "c5ef77ce7d8a7e3c5130aa8e74fa6d34e01555a9ea811d3d091e43d3c6ac3cc9"
+    },
+    {
+      "source": "covers/song/song_20261201_223046_f238.jpg",
+      "bytes": 725150,
+      "localMtime": 1796164248.3145282,
+      "file": "images/c6c34c4f3ceeb39d911fafb4c2cd570b5cb4ffcc77c470414accf5c1f0e99e12.jpg",
+      "sha256": "c6c34c4f3ceeb39d911fafb4c2cd570b5cb4ffcc77c470414accf5c1f0e99e12"
+    },
+    {
+      "source": "covers/song/song_20261201_224217_2d2f.jpg",
+      "bytes": 1301970,
+      "localMtime": 1796164938.8037438,
+      "file": "images/fd8b0f9ca39a6367a3e042d9b0083823cdb2d486497c590392eac1182c23a849.jpg",
+      "sha256": "fd8b0f9ca39a6367a3e042d9b0083823cdb2d486497c590392eac1182c23a849"
+    }
+  ]
+}
